@@ -1,0 +1,160 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: .45rem;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+/* ---------------- Label ---------------- */
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: .35rem;
+
+  font-size: .95rem;
+  font-weight: 600;
+}
+
+.required {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+.note {
+  font-size: .82rem;
+  color: #6b7280;
+}
+
+/* ---------------- Layout ---------------- */
+
+.label-top {
+  flex-direction: column;
+}
+
+.label-left .label {
+  justify-content: flex-start;
+}
+
+.label-center .label {
+  justify-content: center;
+}
+
+.label-right .label {
+  justify-content: flex-end;
+}
+
+/* ---------------- Control ---------------- */
+
+.control {
+  display: flex;
+  align-items: center;
+
+  gap: .5rem;
+
+  border: 1px solid #d1d5db;
+
+  background: white;
+
+  transition: .2s;
+
+  overflow: hidden;
+}
+
+.control:focus-within {
+  border-color: #2563eb;
+}
+
+/* ---------------- Input ---------------- */
+
+.input {
+  flex: 1;
+  width: 100%;
+}
+
+/* ---------------- Slots ---------------- */
+
+.startContent,
+.endContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---------------- Sizes ---------------- */
+
+.size-xs .control {
+  min-height: 32px;
+  padding: .25rem .5rem;
+}
+
+.size-sm .control {
+  min-height: 36px;
+  padding: .4rem .65rem;
+}
+
+.size-md .control {
+  min-height: 42px;
+  padding: .55rem .75rem;
+}
+
+.size-lg .control {
+  min-height: 48px;
+  padding: .7rem .9rem;
+}
+
+.size-xl .control {
+  min-height: 56px;
+  padding: .85rem 1rem;
+}
+
+/* ---------------- Radius ---------------- */
+
+.radius-xs .control {
+  border-radius: 4px;
+}
+
+.radius-sm .control {
+  border-radius: 6px;
+}
+
+.radius-md .control {
+  border-radius: 8px;
+}
+
+.radius-lg .control {
+  border-radius: 12px;
+}
+
+.radius-xl .control {
+  border-radius: 16px;
+}
+
+/* ---------------- Messages ---------------- */
+
+.message {
+  font-size: .82rem;
+}
+
+.helper {
+  color: #6b7280;
+}
+
+.info {
+  color: #2563eb;
+}
+
+.success {
+  color: #16a34a;
+}
+
+.warning {
+  color: #ca8a04;
+}
+
+.error {
+  color: #dc2626;
+}

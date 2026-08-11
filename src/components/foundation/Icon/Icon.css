@@ -1,0 +1,88 @@
+/* ============================================
+   ICON - Foundation Component
+   ============================================ */
+
+.ui-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  line-height: 1;
+  transition: color 0.2s ease;
+}
+
+/* ============================================
+   TAMAÑOS (Basados en tus variables de spacing)
+   ============================================ */
+.ui-icon-xs {
+  width: var(--ui-spacing-xs, 0.75rem);
+  height: var(--ui-spacing-xs, 0.75rem);
+}
+
+.ui-icon-sm {
+  width: var(--ui-spacing-sm, 1rem);
+  height: var(--ui-spacing-sm, 1rem);
+}
+
+.ui-icon-md {
+  width: var(--ui-spacing-md, 1.25rem);
+  height: var(--ui-spacing-md, 1.25rem);
+}
+
+.ui-icon-lg {
+  width: var(--ui-spacing-lg, 1.5rem);
+  height: var(--ui-spacing-lg, 1.5rem);
+}
+
+.ui-icon-xl {
+  width: var(--ui-spacing-xl, 2rem);
+  height: var(--ui-spacing-xl, 2rem);
+}
+
+/* ============================================
+   COLORES (Se conectan con tu ThemeProvider)
+   ============================================ */
+.ui-icon-primary {
+  color: var(--ui-colors-primary);
+}
+.ui-icon-secondary {
+  color: var(--ui-colors-secondary);
+}
+.ui-icon-success {
+  color: var(--ui-colors-success);
+}
+.ui-icon-error {
+  color: var(--ui-colors-error);
+}
+.ui-icon-warning {
+  color: var(--ui-colors-warning);
+}
+.ui-icon-info {
+  color: var(--ui-colors-info);
+}
+.ui-icon-neutral {
+  color: var(--ui-colors-text-secondary);
+}
+.ui-icon-current {
+  color: currentColor;
+}
+.ui-icon-inherit {
+  color: inherit;
+}
+
+/* ============================================
+   VARIANTES (Si el icono soporta fill)
+   ============================================ */
+.ui-icon-filled {
+  /* Si el SVG usa fill="currentColor", esto lo rellena */
+}
+.ui-icon-outlined {
+  /* Si el SVG usa stroke="currentColor", esto dibuja el borde */
+}
+
+/* Aseguramos que el contenido interno (SVG) ocupe todo el espacio */
+.ui-icon > svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}

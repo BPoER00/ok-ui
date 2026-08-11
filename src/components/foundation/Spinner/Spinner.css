@@ -1,0 +1,84 @@
+/* ============================================
+   SPINNER - Foundation Component
+   ============================================ */
+
+.ui-spinner {
+  display: inline-block;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: currentColor;
+  border-right-color: transparent;
+  animation: ui-spin var(--ui-spinner-speed, 0.6s) linear infinite;
+  box-sizing: border-box;
+  vertical-align: middle;
+}
+
+/* ============================================
+   TAMAÑOS (basados en tus variables de spacing)
+   ============================================ */
+.ui-spinner-xs {
+  width: var(--ui-spacing-xs, 0.75rem);
+  height: var(--ui-spacing-xs, 0.75rem);
+  border-width: 1.5px;
+}
+
+.ui-spinner-sm {
+  width: var(--ui-spacing-sm, 1rem);
+  height: var(--ui-spacing-sm, 1rem);
+  border-width: 2px;
+}
+
+.ui-spinner-md {
+  width: var(--ui-spacing-md, 1.25rem);
+  height: var(--ui-spacing-md, 1.25rem);
+  border-width: 2.5px;
+}
+
+.ui-spinner-lg {
+  width: var(--ui-spacing-lg, 1.5rem);
+  height: var(--ui-spacing-lg, 1.5rem);
+  border-width: 3px;
+}
+
+.ui-spinner-xl {
+  width: var(--ui-spacing-xl, 2rem);
+  height: var(--ui-spacing-xl, 2rem);
+  border-width: 3.5px;
+}
+
+/* ============================================
+   COLORES (Se conectan con tu ThemeProvider)
+   ============================================ */
+.ui-spinner-primary {
+  color: var(--ui-colors-primary);
+}
+.ui-spinner-secondary {
+  color: var(--ui-colors-secondary);
+}
+.ui-spinner-success {
+  color: var(--ui-colors-success);
+}
+.ui-spinner-error {
+  color: var(--ui-colors-error);
+}
+.ui-spinner-warning {
+  color: var(--ui-colors-warning);
+}
+.ui-spinner-info {
+  color: var(--ui-colors-info);
+}
+.ui-spinner-neutral {
+  color: var(--ui-colors-text-secondary);
+}
+.ui-spinner-current {
+  color: currentColor;
+}
+
+/* ============================================
+   ANIMACIÓN
+   ============================================ */
+@keyframes ui-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

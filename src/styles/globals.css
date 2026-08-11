@@ -1,0 +1,129 @@
+/* src/styles/globals.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ============================================
+   ESTILOS BASE (LIGHT MODE POR DEFECTO)
+   ============================================ */
+:root {
+  /* Colores Light */
+  --ui-colors-primary: #3b82f6;
+  --ui-colors-secondary: #64748b;
+  --ui-colors-background: #ffffff;
+  --ui-colors-text: #1e293b;
+  --ui-colors-border: #e2e8f0;
+  --ui-colors-surface: #f8fafc;
+  --ui-colors-text-secondary: #64748b;
+  --ui-colors-text-inverse: #ffffff;
+  --ui-colors-success: #22c55e;
+  --ui-colors-error: #ef4444;
+  --ui-colors-warning: #f59e0b;
+  --ui-colors-info: #3b82f6;
+  
+  /* Tipografía */
+  --ui-typography-fontFamily: system-ui, -apple-system, sans-serif;
+  --ui-typography-fontSize-xs: 0.75rem;
+  --ui-typography-fontSize-sm: 0.875rem;
+  --ui-typography-fontSize-md: 1rem;
+  --ui-typography-fontSize-lg: 1.125rem;
+  --ui-typography-fontSize-xl: 1.25rem;
+  --ui-typography-fontSize-2xl: 1.5rem;
+  
+  /* Espaciado */
+  --ui-spacing-xs: 0.25rem;
+  --ui-spacing-sm: 0.5rem;
+  --ui-spacing-md: 1rem;
+  --ui-spacing-lg: 1.5rem;
+  --ui-spacing-xl: 2rem;
+  --ui-spacing-2xl: 3rem;
+  
+  /* Bordes */
+  --ui-borderRadius-none: 0;
+  --ui-borderRadius-sm: 0.25rem;
+  --ui-borderRadius-md: 0.5rem;
+  --ui-borderRadius-lg: 0.75rem;
+  --ui-borderRadius-xl: 1rem;
+  --ui-borderRadius-full: 9999px;
+}
+
+/* ============================================
+   DARK MODE - CUANDO HTML TIENE CLASE 'dark'
+   ============================================ */
+html.dark,
+body.dark {
+  --ui-colors-primary: #60a5fa !important;
+  --ui-colors-secondary: #94a3b8 !important;
+  --ui-colors-background: #0f172a !important;
+  --ui-colors-text: #e2e8f0 !important;
+  --ui-colors-border: #334155 !important;
+  --ui-colors-surface: #1e293b !important;
+  --ui-colors-text-secondary: #94a3b8 !important;
+  --ui-colors-text-inverse: #0f172a !important;
+  --ui-colors-success: #4ade80 !important;
+  --ui-colors-error: #f87171 !important;
+  --ui-colors-warning: #fbbf24 !important;
+  --ui-colors-info: #60a5fa !important;
+}
+
+/* ============================================
+   ESTILOS DEL BODY
+   ============================================ */
+body {
+  font-family: var(--ui-typography-fontFamily, system-ui, -apple-system, sans-serif);
+  background-color: var(--ui-colors-background) !important;
+  color: var(--ui-colors-text) !important;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* ============================================
+   CLASES UTILITARIAS
+   ============================================ */
+.transition-theme {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.bg-background {
+  background-color: var(--ui-colors-background) !important;
+}
+
+.bg-surface {
+  background-color: var(--ui-colors-surface) !important;
+}
+
+.text-text {
+  color: var(--ui-colors-text) !important;
+}
+
+.text-text-secondary {
+  color: var(--ui-colors-text-secondary) !important;
+}
+
+.border-border {
+  border-color: var(--ui-colors-border) !important;
+}
+
+/* ============================================
+   DEBUG - PARA VER CLASES APLICADAS
+   ============================================ */
+/* Puedes descomentar esto para debuggear */
+/*
+html::after {
+  content: attr(class);
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(0,0,0,0.8);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  z-index: 9999;
+}
+*/
