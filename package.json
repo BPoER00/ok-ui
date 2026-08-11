@@ -2,15 +2,15 @@
   "name": "ok-ui",
   "version": "0.1.0",
   "type": "module",
-  "main": "./dist/ok-ui.cjs.js",
-  "module": "./dist/ok-ui.es.js",
+  "main": "./dist/ok-ui.cjs.ts",
+  "module": "./dist/ok-ui.es.ts",
   "types": "./dist/index.d.ts",
   "files": ["dist"],
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/ok-ui.es.js",
-      "require": "./dist/ok-ui.cjs.js"
+      "import": "./dist/ok-ui.es.ts",
+      "require": "./dist/ok-ui.cjs.ts"
     },
     "./styles": {
       "import": "./dist/styles.css",

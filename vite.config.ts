@@ -1,5 +1,3 @@
-// vite.config.ts
-
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import path from "path";
@@ -15,7 +13,7 @@ export default defineConfig({
       entry: path.resolve(__dirname, "src/index.ts"),
       name: "OkUI",
       formats: ["es", "cjs"],
-      fileName: (format) => `ok-ui.${format}.js`,
+      fileName: (format) => `ok-ui.${format}.ts`,
     },
     rollupOptions: {
       external: ["react", "react-dom", "react/jsx-runtime"],
